@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\InheritanceTask2\bin\Debug\net8.0\InheritanceTask2.exe
+C:\Users\HP\source\repos\InheritanceTask2\bin\Debug\net8.0\InheritanceTask2.deps.json
+C:\Users\HP\source\repos\InheritanceTask2\bin\Debug\net8.0\InheritanceTask2.runtimeconfig.json
+C:\Users\HP\source\repos\InheritanceTask2\bin\Debug\net8.0\InheritanceTask2.dll
+C:\Users\HP\source\repos\InheritanceTask2\bin\Debug\net8.0\InheritanceTask2.pdb
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\InheritanceTask2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\InheritanceTask2.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\InheritanceTask2.AssemblyInfo.cs
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\InheritanceTask2.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\InheritanceTask2.dll
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\refint\InheritanceTask2.dll
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\InheritanceTask2.pdb
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\InheritanceTask2.genruntimeconfig.cache
+C:\Users\HP\source\repos\InheritanceTask2\obj\Debug\net8.0\ref\InheritanceTask2.dll
